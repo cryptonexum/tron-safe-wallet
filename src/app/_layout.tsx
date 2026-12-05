@@ -17,7 +17,11 @@ export default function RootLayout() {
             contentStyle: { backgroundColor: COLORS.bg },
             animation: 'slide_from_right',
           }}
-        />
+        >
+          <Stack.Screen name="index" options={{ gestureEnabled: false }} />
+          <Stack.Screen name="(onboarding)" options={{ gestureEnabled: false }} />
+          <Stack.Screen name="(tabs)" options={{ gestureEnabled: false }} />
+        </Stack>
       </WalletProvider>
     </SafeAreaProvider>
   );

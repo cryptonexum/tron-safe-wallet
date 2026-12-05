@@ -95,6 +95,9 @@ export default function VerifyBackupScreen() {
         biometricsEnabled: Boolean(onboardingDraft.biometricsEnabled),
         accountName: walletName.trim() || 'Main TRON Wallet',
       });
+      if (router.canDismiss()) {
+        router.dismissAll();
+      }
       router.replace('/(tabs)');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to create wallet');

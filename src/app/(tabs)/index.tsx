@@ -7,8 +7,10 @@ import {
   ActivityIndicator,
   FlatList,
   Image,
+  KeyboardAvoidingView,
   Linking,
   Modal,
+  Platform,
   Pressable,
   RefreshControl,
   ScrollView,
@@ -49,6 +51,7 @@ export default function DashboardScreen() {
   const [manualRefreshing, setManualRefreshing] = useState(false);
   const [addTokenVisible, setAddTokenVisible] = useState(false);
   const [sendPickerVisible, setSendPickerVisible] = useState(false);
+  const [sendSearch, setSendSearch] = useState('');
   const [showAllVisible, setShowAllVisible] = useState(false);
   const [activeTab, setActiveTab] = useState<'tokens' | 'defi' | 'collectibles'>('tokens');
   const [tokenSearch, setTokenSearch] = useState('');
@@ -261,7 +264,10 @@ export default function DashboardScreen() {
           {/* Quick Actions */}
           <View style={styles.actionsRow}>
             <Pressable
-              onPress={() => setSendPickerVisible(true)}
+              onPress={() => {
+                setSendSearch('');
+                setSendPickerVisible(true);
+              }}
               style={({ pressed }) => [styles.actionItem, pressed && { opacity: 0.75 }]}
             >
               <View style={[styles.actionCircle, { backgroundColor: COLORS.primary }]}>
@@ -848,13 +854,34 @@ export default function DashboardScreen() {
         animationType="slide"
         onRequestClose={() => setSendPickerVisible(false)}
       >
-        <View style={styles.sendModalBackdrop}>
+        <KeyboardAvoidingView
+          behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+          style={styles.sendModalBackdrop}
+        >
           <View style={styles.sendModalSheet}>
             <View style={styles.modalHeader}>
               <Text style={styles.modalTitle}>Select Coin to Send</Text>
               <Pressable onPress={() => setSendPickerVisible(false)}>
                 <Ionicons name="close" size={22} color={COLORS.textSecondary} />
               </Pressable>
+            </View>
+
+            <View style={styles.sendSearchBar}>
+              <Ionicons name="search" size={17} color={COLORS.textMuted} />
+              <TextInput
+                value={sendSearch}
+                onChangeText={setSendSearch}
+                placeholder="Search symbol, name, or contract..."
+                placeholderTextColor={COLORS.textMuted}
+                autoCapitalize="none"
+                autoCorrect={false}
+                style={styles.searchInput}
+              />
+              {sendSearch.length > 0 ? (
+                <Pressable onPress={() => setSendSearch('')}>
+                  <Ionicons name="close-circle" size={17} color={COLORS.textMuted} />
+                </Pressable>
+              ) : null}
             </View>
 
             {(() => {
@@ -865,11 +892,22 @@ export default function DashboardScreen() {
                   return t.balanceNumber > 0;
                 }
               });
-              const list = nonZero.length > 0 ? nonZero : balances;
+              const baseList = nonZero.length > 0 ? nonZero : balances;
+              const q = sendSearch.trim().toLowerCase();
+              const list = q
+                ? baseList.filter(
+                    (t) =>
+                      t.symbol.toLowerCase().includes(q) ||
+                      t.name.toLowerCase().includes(q) ||
+                      t.contractAddress.toLowerCase().includes(q)
+                  )
+                : baseList;
               if (list.length === 0) {
                 return (
                   <Text style={styles.emptySearchText}>
-                    No tokens available yet. Pull to refresh or deposit TRX.
+                    {q
+                      ? 'No matching coin found.'
+                      : 'No tokens available yet. Pull to refresh or deposit TRX.'}
                   </Text>
                 );
               }
@@ -877,7 +915,8 @@ export default function DashboardScreen() {
                 <FlatList
                   data={list}
                   keyExtractor={(item) => item.contractAddress}
-                  style={{ maxHeight: 380 }}
+                  keyboardShouldPersistTaps="handled"
+                  style={{ maxHeight: 360 }}
                   contentContainerStyle={{ gap: SPACING.sm, paddingTop: SPACING.xs }}
                   renderItem={({ item }) => (
                     <Pressable
@@ -920,7 +959,7 @@ export default function DashboardScreen() {
               );
             })()}
           </View>
-        </View>
+        </KeyboardAvoidingView>
       </Modal>
     </SafeAreaView>
   );
@@ -1641,6 +1680,16 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: 'rgba(0,0,0,0.72)',
     justifyContent: 'flex-end',
+  },
+  sendSearchBar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: COLORS.card,
+    borderRadius: RADIUS.md,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    paddingHorizontal: SPACING.md,
+    gap: SPACING.sm,
   },
   sendModalSheet: {
     backgroundColor: COLORS.bgElevated,

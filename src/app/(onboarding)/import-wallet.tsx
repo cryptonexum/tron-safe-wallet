@@ -104,6 +104,9 @@ export default function ImportWalletScreen() {
       if (isPkOnlyMode) {
         router.back();
       } else {
+        if (router.canDismiss()) {
+          router.dismissAll();
+        }
         router.replace('/(tabs)');
       }
     } catch (err) {
