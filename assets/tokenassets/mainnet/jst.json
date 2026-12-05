@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9",
+  "symbol": "JST",
+  "name": "JUST",
+  "decimals": 18,
+  "isDefault": true,
+  "coingeckoId": "just",
+  "color": "#D9382C",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/assets/TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9/logo.png"
+}

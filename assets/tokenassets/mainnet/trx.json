@@ -1,0 +1,11 @@
+{
+  "contractAddress": "TRX",
+  "symbol": "TRX",
+  "name": "TRON",
+  "decimals": 6,
+  "isNative": true,
+  "isDefault": true,
+  "coingeckoId": "tron",
+  "color": "#EF0027",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/info/logo.png"
+}

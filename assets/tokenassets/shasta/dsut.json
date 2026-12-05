@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TJzvEcwvYnZ9z63FPpMmYaau77JegZWYuM",
+  "symbol": "DSUT",
+  "name": "XStack DSUT",
+  "decimals": 6,
+  "isDefault": true,
+  "coingeckoId": "evaa-protocol",
+  "color": "#F7931A",
+  "logoURI": "https://assets.coingecko.com/coins/images/69601/standard/evaa.png"
+}

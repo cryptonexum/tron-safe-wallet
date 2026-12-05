@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TUpMhErZL2fhh4sVNULAbNKLokS4GjC1F4",
+  "symbol": "TUSD",
+  "name": "TrueUSD",
+  "decimals": 18,
+  "isDefault": false,
+  "coingeckoId": "true-usd",
+  "color": "#1A5AFF",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/assets/TUpMhErZL2fhh4sVNULAbNKLokS4GjC1F4/logo.png"
+}

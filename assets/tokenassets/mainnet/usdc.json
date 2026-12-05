@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TEkxiTehnzSmSe2XqrBj4w32RUN966rdz8",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "decimals": 6,
+  "isDefault": true,
+  "coingeckoId": "usd-coin",
+  "color": "#2775CA",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/assets/TEkxiTehnzSmSe2XqrBj4w32RUN966rdz8/logo.png"
+}

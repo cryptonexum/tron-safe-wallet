@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TSSMHYeV2uE9qYH95DqyoCuNCzEL1NvU3S",
+  "symbol": "SUN",
+  "name": "SUN",
+  "decimals": 18,
+  "isDefault": false,
+  "coingeckoId": "sun-token",
+  "color": "#F97316",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/assets/TSSMHYeV2uE9qYH95DqyoCuNCzEL1NvU3S/logo.png"
+}

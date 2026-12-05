@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4",
+  "symbol": "BTT",
+  "name": "BitTorrent",
+  "decimals": 18,
+  "isDefault": false,
+  "coingeckoId": "bittorrent",
+  "color": "#000000",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/assets/TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4/logo.png"
+}

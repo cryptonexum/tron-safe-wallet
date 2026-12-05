@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "ignoreDeprecations": "6.0",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": ".test-dist",
+    "rootDir": "."
+  },
+  "include": [
+    "assets/tokenassets/**/*.ts",
+    "src/types/**/*.ts",
+    "src/constants/**/*.ts",
+    "src/services/tron/**/*.ts",
+    "tests/**/*.ts"
+  ]
+}

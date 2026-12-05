@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TLa2f6VPqDgRE67v1736s7bJ8Ray5wYjU7",
+  "symbol": "WIN",
+  "name": "WINkLink",
+  "decimals": 6,
+  "isDefault": false,
+  "coingeckoId": "wink",
+  "color": "#F59E0B",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/assets/TLa2f6VPqDgRE67v1736s7bJ8Ray5wYjU7/logo.png"
+}

@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TFczxzPhnThNSqr5by8tvxsdCFRRz6cPNq",
+  "symbol": "NFT",
+  "name": "APENFT",
+  "decimals": 6,
+  "isDefault": false,
+  "coingeckoId": "apenft",
+  "color": "#7C3AED",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/assets/TFczxzPhnThNSqr5by8tvxsdCFRRz6cPNq/logo.png"
+}

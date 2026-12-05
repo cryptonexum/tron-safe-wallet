@@ -1,0 +1,10 @@
+{
+  "contractAddress": "TPYmHEhy5n8TCEfYGqW2rPxsghSfzghPDn",
+  "symbol": "USDD",
+  "name": "Decentralized USD",
+  "decimals": 18,
+  "isDefault": true,
+  "coingeckoId": "usdd",
+  "color": "#0E7B73",
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/tron/assets/TPYmHEhy5n8TCEfYGqW2rPxsghSfzghPDn/logo.png"
+}

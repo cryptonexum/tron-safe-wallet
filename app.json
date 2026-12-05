@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Tron Safe Wallet",
+    "slug": "tron-safe-wallet",
+    "scheme": "tronsafewallet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tronsafewallet.app"
+    },
+    "android": {
+      "package": "com.tronsafewallet.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0C12",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": false,
+          "faceIDPermission": "Allow Tron Safe Wallet to protect and unlock your wallet with Face ID."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Tron Safe Wallet to verify your identity with Face ID."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Tron Safe Wallet to scan TRON wallet address QR codes."
+        }
+      ],
+      "expo-sharing"
+    ]
+  }
+}
