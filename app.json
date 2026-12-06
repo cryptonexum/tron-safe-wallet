@@ -9,14 +9,13 @@
     "userInterfaceStyle": "dark",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.tronsafewallet.app"
+      "bundleIdentifier": "com.novoorbis.tronsafewallet"
     },
     "android": {
-      "package": "com.tronsafewallet.app",
+      "package": "com.novoorbis.tronsafewallet",
       "adaptiveIcon": {
-        "backgroundColor": "#0A0C12",
+        "backgroundColor": "#FFFFFF",
         "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
@@ -30,13 +29,13 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/splash-icon.png",
-          "imageWidth": 200,
+          "image": "./assets/android-icon-foreground.png",
+          "imageWidth": 240,
           "resizeMode": "contain",
-          "backgroundColor": "#0A0C12",
+          "backgroundColor": "#080A0F",
           "dark": {
-            "image": "./assets/splash-icon.png",
-            "backgroundColor": "#0A0C12"
+            "image": "./assets/android-icon-foreground.png",
+            "backgroundColor": "#080A0F"
           }
         }
       ],

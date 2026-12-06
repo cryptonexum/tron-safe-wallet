@@ -1,4 +1,4 @@
-package com.tronsafewallet.app
+package com.novoorbis.tronsafewallet
 
 import android.app.Application
 import android.content.res.Configuration

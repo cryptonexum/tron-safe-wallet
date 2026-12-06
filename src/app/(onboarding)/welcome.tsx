@@ -38,10 +38,7 @@ export default function WelcomeScreen() {
     <SafeAreaView style={styles.safe}>
       <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
         <View style={styles.hero}>
-          <LinearGradient
-            colors={['rgba(255,45,67,0.22)', 'rgba(255,45,67,0.0)']}
-            style={styles.glow}
-          />
+       
           <TronLogo size={78} />
           <Text style={styles.appName}>Tron Safe Wallet</Text>
           <Text style={styles.tagline}>
